@@ -9,12 +9,12 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme {
-  --color-brown-100: #f9f8f6;
-  --color-brown-200: #efeeeb;
-  --color-brown-300: #dad6d1;
+  --color-brown-100: #FAF8F1;
+  --color-brown-200: #B5C99A;
+  --color-brown-300: #E3EBD7;
   --color-brown-400: #75716b;
-  --color-brown-500: #43403b;
-  --color-brown-600: #26231e;
+  --color-brown-500: #E9A49B;
+  --color-brown-600: #D7796D;
 
   --color-brand-orange: #f2b68c;
   --color-brand-green: #12b279;

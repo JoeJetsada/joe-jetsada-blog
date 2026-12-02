@@ -4,7 +4,7 @@ export default function NavigationBar() {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-brown-300 bg-brown-100">
+    <header className="sticky top-0 z-50 border-b border-brown-400 bg-brown-200">
       <nav className="mx-auto flex h-14 max-w-7xl items-center justify-between px-5 md:h-16 md:px-12 lg:px-[72px]">
         
         <a
@@ -12,7 +12,7 @@ export default function NavigationBar() {
           className="text-2xl font-medium leading-none text-brown-600"
           aria-label="hh. home"
         >
-          hh<span className="text-brand-green">.</span>
+          Jn<span className="text-brand-redcoral">.</span>
         </a>
 
         <div className="hidden items-center gap-3 md:flex">
