@@ -5,19 +5,18 @@ export default function HeroSection() {
 
         <div className="text-center md:text-right">
           <h1 className="text-[32px] font-semibold leading-tight text-brown-600 sm:text-4xl md:text-[40px] lg:text-5xl">
-            Stay Informed,
-            <br className="md:hidden" /> Stay Inspired
+            Weird trees,
+            <br className="md:hidden" /> wild stories.
           </h1>
           <p className="mx-auto mt-4 max-w-xs text-sm leading-relaxed text-brown-400 md:ml-auto md:mr-0 md:mt-6 md:max-w-[220px] md:text-xs lg:max-w-[260px] lg:text-sm">
-            Discover a World of Knowledge at Your Fingertips. Your Daily Dose of
-            Inspiration and Information.
+            Some trees don't just grow they look like they came from another planet.
           </p>
         </div>
 
 
         <div className="w-full md:order-none md:w-[236px] lg:w-[300px]">
           <img
-            src="https://res.cloudinary.com/dcbpjtd1r/image/upload/v1728449784/my-blog-post/xgfy0xnvyemkklcqodkg.jpg"
+            src="https://scontent.fbkk3-4.fna.fbcdn.net/v/t39.30808-6/593698700_10238633987967001_7585444579475807869_n.jpg?stp=dst-jpg_tt6&cstp=mx1536x1536&ctp=s1536x1536&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeFag9nYcp6yrwE5QbSO3h3D-pSRiaBBpsr6lJGJoEGmyqejCGKQHSH63Jm8SYEBeyY&_nc_ohc=62XEJd4gkKwQ7kNvwFG8WXo&_nc_oc=AdqwnRGYcVMXtS5npS_aIT613s1v_JVWc7BhAMCuc1ymZ270rUiCBGcLIe0fNmH0Mpw&_nc_zt=23&_nc_ht=scontent.fbkk3-4.fna&_nc_gid=h8UKdP6iBD5swMRE1AnWJw&_nc_ss=7b3a8&oh=00_AQX1WZyyb5-J4c9Z9l3yH1iz2TOGtHbvpvHTInE3_2XZNw&oe=6B15A8B4"
             alt="Thompson P. hiking with a cat on his shoulder"
             className="aspect-[3/4] w-full rounded-2xl object-cover md:aspect-[236/323]"
           />
@@ -27,16 +26,14 @@ export default function HeroSection() {
         <div className="w-full text-left md:w-auto">
           <p className="text-xs text-brown-400 md:text-[10px]">-Author</p>
           <h2 className="mt-1 text-xl font-semibold text-brown-600 md:text-lg md:font-medium">
-            Thompson P.
+            Jetsada .N
           </h2>
           <p className="mt-3 text-base leading-relaxed text-brown-400 md:max-w-[260px] md:text-xs lg:max-w-[300px] lg:text-sm">
-            I am a pet enthusiast and freelance writer who specializes in animal
-            behavior and care. With a deep love for cats, I enjoy sharing
-            insights on feline companionship and wellness.
+            I'm Joe,  a dedicated collector with a deep interest in rare and extraordinary plant species. 
+            In my spare time, I propagate new plants, repot them as they grow, and give each one the attention and care it needs to thrive.
           </p>
           <p className="mt-6 text-base leading-relaxed text-brown-400 md:mt-5 md:max-w-[260px] md:text-xs lg:max-w-[300px] lg:text-sm">
-            When i&apos;m not writing, I spends time volunteering at my local
-            animal shelter, helping cats find loving homes.
+            I hope to share their unique stories and characteristics, and perhaps inspire others to discover the joy of growing one of their own.
           </p>
         </div>
       </div>
