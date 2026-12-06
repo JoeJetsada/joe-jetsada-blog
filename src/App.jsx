@@ -6,12 +6,10 @@ import ArticleSection from "@/components/ArticleSection.jsx";
 function App() {
   return (
   <>
-    <div className="min-h-screen bg-brown-100">
+    <div className="min-h-screen bg-bg-100 bg-[url('@/assets/flower.png')] bg-cover bg-center bg-fixed">
       <NavigationBar />
-      <main>
-        <HeroSection />
-        <ArticleSection />
-      </main>
+      <HeroSection />
+      <ArticleSection />
       <Footer />
     </div>
   </>
