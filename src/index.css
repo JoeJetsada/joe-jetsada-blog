@@ -9,17 +9,23 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme {
-  --color-brown-100: #FAF8F1;
-  --color-brown-200: #B5C99A;
-  --color-brown-300: #E3EBD7;
-  --color-brown-400: #75716b;
-  --color-brown-500: #E9A49B;
-  --color-brown-600: #D7796D;
 
-  --color-brand-orange: #f2b68c;
-  --color-brand-green: #12b279;
-  --color-brand-green-soft: #d7f2e9;
-  --color-brand-red: #eb5164;
+  --color-bg-100: #E3EBD7;
+  --color-accent-100: #D99B26;
+
+  --color-red-100: #f2b68c;
+  --color-red-200: #E9A49B;
+  --color-red-300: #D7796D;
+  --color-red-400: #eb5164;
+
+  --color-green-100: #d7f2e9;
+  --color-green-200: #B5C99A;
+  --color-green-300: #12b279;
+
+  --color-text-100: #75716b;
+  --color-text-200: #372516;
+  --color-text-300: #ffffff;
+
 }
 
 @theme inline {

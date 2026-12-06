@@ -11,15 +11,15 @@ function GithubIcon(props) {
 }
 
 const iconLinkClass =
-  "flex size-6 items-center justify-center rounded-full bg-brown-600 text-white transition-opacity hover:opacity-80";
+  "flex size-6 items-center justify-center rounded-full bg-red-400 text-white transition-opacity hover:opacity-80";
 
 export default function Footer() {
   return (
-    <footer className="bg-brown-200">
+    <footer className="bg-green-200">
       <div className="mx-auto flex max-w-7xl flex-col items-center gap-6 px-5 py-10 md:flex-row md:justify-between md:px-12 md:py-7 lg:px-[72px]">
         {/* Get in touch + social icons */}
         <div className="flex items-center gap-6 md:gap-4">
-          <span className="text-base font-medium text-brown-600">Get in touch</span>
+          <span className="text-base font-medium text-red-400">Get in touch</span>
 
           <div className="flex items-center gap-4">
             <a
@@ -37,7 +37,7 @@ export default function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="GitHub"
-              className="text-brown-600 transition-opacity hover:opacity-80"
+              className="text-red-400 transition-opacity hover:opacity-80"
             >
               <GithubIcon className="size-6" />
             </a>
@@ -57,7 +57,7 @@ export default function Footer() {
         {/* Home page link */}
         <a
           href="/"
-          className="text-base font-medium text-brown-600 underline underline-offset-2 transition-colors hover:text-brown-500"
+          className="text-base font-medium text-red-400 underline underline-offset-2 transition-colors hover:text-red-4i00/80"
         >
           Home page
         </a>
