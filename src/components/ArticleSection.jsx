@@ -5,7 +5,7 @@ import BlogCard from "@/components/BlogCard";
 import { blogPosts } from "@/data/blogPosts";
 
 export default function ArticleSection() {
-  const CATEGORIES = ["Variegated", "Rare Foliage", "Exotic Species", "Collector's Plants"];
+  const CATEGORIES = [ "Rare flower","Rare Foliage", "Succulent","Exotic Species","Variegated"];
   const [activeCategory, setActiveCategory] = useState(CATEGORIES[0]);
 
   return (
@@ -80,7 +80,7 @@ export default function ArticleSection() {
 
       {/* Article Grid */}
       <div className="mt-6 grid grid-cols-1 gap-6 px-4 md:grid-cols-2 md:px-0">
-        {blogPosts.map((post) => (
+        {blogPosts.filter((post) => post.category === activeCategory).map((post) => (
           <BlogCard
             key={post.id}
             image={post.image}
