@@ -1,6 +1,7 @@
 import ArticleFilterBar from "@/components/ArticleFilterBar";
 import ArticleGrid from "@/components/ArticleGrid";
 import { useArticlePosts } from "@/hooks/useArticlePosts";
+import { Button } from "@/components/ui/button";
 
 export default function ArticleSection() {
   const {
@@ -52,12 +53,14 @@ export default function ArticleSection() {
 
       {showViewMore && (
         <div className="mt-8 flex justify-center px-4">
-          <button
+          <Button
+            variant="accent"
+            size="lg"
             onClick={loadMorePosts}
-            className="rounded-lg bg-green-200 px-8 py-3 font-medium text-red-400 transition-colors hover:bg-green-300"
+            className="px-8"
           >
             View More
-          </button>
+          </Button>
         </div>
       )}
     </section>

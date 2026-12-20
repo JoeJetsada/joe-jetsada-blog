@@ -3,6 +3,7 @@ import { useParams, Link } from "react-router-dom";
 import axios from "axios";
 import ReactMarkdown from "react-markdown";
 import { formatDate } from "@/utils/formatDate";
+import PostInteractionBar from "@/components/PostInteractionBar";
 
 const API_URL = "https://blog-post-project-api.vercel.app/posts";
 
@@ -45,7 +46,7 @@ export default function PostPage() {
         ← Back
       </Link>
 
-      <span className="rounded-full bg-green-100 px-3 py-1 text-xs font-medium text-green-700">
+      <span className="rounded-full bg-green-100 px-3 py-1 text-xs font-medium text-green-300">
         {post.category}
       </span>
 
@@ -71,6 +72,8 @@ export default function PostPage() {
       <div className="markdown mt-8 text-text-200">
         <ReactMarkdown>{post.content}</ReactMarkdown>
       </div>
+
+      <PostInteractionBar likeCount={post.likeCount ?? 0} postTitle={post.title} />
     </article>
   );
 }
