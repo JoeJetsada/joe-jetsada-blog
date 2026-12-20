@@ -69,7 +69,7 @@ export default function PostPage() {
         className="mt-6 w-full rounded-2xl object-cover"
       />
 
-      <div className="markdown mt-8 text-text-200">
+      <div className="markdown mt-8 text-red-300">
         <ReactMarkdown>{post.content}</ReactMarkdown>
       </div>
 
