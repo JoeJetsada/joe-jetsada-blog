@@ -1,35 +1,28 @@
-export default function BlogCard({ image, category, title, description, author, date }) {
+import { Link } from "react-router-dom";
+
+export default function BlogCard({ id, image, category, title, description, author, date }) {
   return (
     <div className="flex flex-col overflow-hidden rounded-2xl bg-white">
-      {/* Thumbnail */}
-      <div className="aspect-[4/3] w-full overflow-hidden">
-        <img
-          src={image}
-          alt={title}
-          className="h-full w-full object-cover"
-        />
-      </div>
+      <Link to={`/post/${id}`} className="aspect-[4/3] w-full overflow-hidden block">
+        <img src={image} alt={title} className="h-full w-full object-cover transition-transform duration-300 hover:scale-105" />
+      </Link>
 
-      {/* Content */}
       <div className="flex flex-1 flex-col gap-3 p-5">
-        {/* Category badge */}
         <span className="w-fit rounded-full bg-green-100 px-3 py-1 text-xs font-medium text-green-700">
           {category}
         </span>
 
-        {/* Title */}
-        <h3 className="text-lg font-semibold leading-snug text-accent-100">
-          {title}
-        </h3>
+        <Link to={`/post/${id}`}>
+          <h3 className="text-lg font-semibold leading-snug text-accent-100 hover:underline">
+            {title}
+          </h3>
+        </Link>
 
-        {/* Description */}
         <p className="line-clamp-2 flex-1 text-sm leading-relaxed text-red-400">
           {description}
         </p>
 
-        {/* Author & Date */}
         <div className="flex items-center gap-2 pt-1">
-          {/* Avatar placeholder */}
           <div className="flex size-8 items-center justify-center rounded-full bg-green-200 text-xs font-semibold text-red-400">
             {author.charAt(0)}
           </div>

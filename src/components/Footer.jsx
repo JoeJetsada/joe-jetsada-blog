@@ -17,7 +17,6 @@ export default function Footer() {
   return (
     <footer className="bg-green-200">
       <div className="mx-auto flex max-w-7xl flex-col items-center gap-6 px-5 py-10 md:flex-row md:justify-between md:px-12 md:py-7 lg:px-[72px]">
-        {/* Get in touch + social icons */}
         <div className="flex items-center gap-6 md:gap-4">
           <span className="text-base font-medium text-red-400">Get in touch</span>
 
@@ -54,10 +53,9 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Home page link */}
         <a
           href="/"
-          className="text-base font-medium text-red-400 underline underline-offset-2 transition-colors hover:text-red-4i00/80"
+          className="text-base font-medium text-red-400 underline underline-offset-2 transition-colors hover:text-red-400/80"
         >
           Home page
         </a>
