@@ -10,10 +10,11 @@ import {
   AlertDialogFooter,
   AlertDialogAction,
 } from "@/components/ui/alert-dialog";
-
-const isLoggedIn = false;
+import { useAuth } from "@/context/AuthContext";
 
 export default function PostInteractionBar({ likeCount = 0, postTitle = "" }) {
+  const { currentUser } = useAuth();
+  const isLoggedIn = !!currentUser;
   const [copied, setCopied] = useState(false);
   const [alertOpen, setAlertOpen] = useState(false);
   const [alertAction, setAlertAction] = useState("");
@@ -38,12 +39,7 @@ export default function PostInteractionBar({ likeCount = 0, postTitle = "" }) {
     window.open(links[platform], "_blank", "noopener,noreferrer");
   }
 
-  function handleLike() {
-    if (!isLoggedIn) {
-      setAlertAction("like");
-      setAlertOpen(true);
-    }
-  }
+
 
   function handleCommentSubmit() {
     if (!isLoggedIn) {
