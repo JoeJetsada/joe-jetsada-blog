@@ -19,7 +19,7 @@ export default function PostPage() {
     axios
       .get(`${API_URL}/${postId}`)
       .then(({ data }) => setPost(data))
-      .catch(() => setError("Post not found."))
+      .catch((err) => { console.error(err); setError("Post not found."); })
       .finally(() => setIsLoading(false));
   }, [postId]);
 

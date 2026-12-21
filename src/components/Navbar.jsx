@@ -27,12 +27,12 @@ export default function NavigationBar() {
         <div className="hidden items-center gap-3 md:flex">
           {currentUser ? (
             <>
-              <div className="flex items-center gap-2">
+              <Link to="/member/profile" className="flex items-center gap-2 hover:opacity-80 transition-opacity">
                 <div className="flex size-8 items-center justify-center rounded-full bg-accent-100 text-sm font-semibold text-text-200">
                   {currentUser.name.charAt(0).toUpperCase()}
                 </div>
                 <span className="text-sm font-medium text-red-400">{currentUser.name}</span>
-              </div>
+              </Link>
               <Button
                 variant="accent-outline"
                 className="rounded-full px-5"
@@ -86,12 +86,16 @@ export default function NavigationBar() {
         <div className="flex flex-col gap-3 border-t border-green-200 bg-bg-100 px-5 py-4 md:hidden">
           {currentUser ? (
             <>
-              <div className="flex items-center gap-2 px-1">
+              <Link
+                to="/member/profile"
+                onClick={() => setIsOpen(false)}
+                className="flex items-center gap-2 px-1 hover:opacity-80 transition-opacity"
+              >
                 <div className="flex size-8 items-center justify-center rounded-full bg-accent-100 text-sm font-semibold text-text-200">
                   {currentUser.name.charAt(0).toUpperCase()}
                 </div>
                 <span className="text-sm font-medium text-red-400">{currentUser.name}</span>
-              </div>
+              </Link>
               <Button
                 variant="accent-outline"
                 className="rounded-full py-2.5 h-auto w-full"
