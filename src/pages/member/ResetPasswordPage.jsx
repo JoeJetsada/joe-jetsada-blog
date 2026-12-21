@@ -1,6 +1,16 @@
 import { useState } from "react";
 import { CircleCheck, Eye, EyeOff } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import {
+  AlertDialog,
+  AlertDialogContent,
+  AlertDialogHeader,
+  AlertDialogTitle,
+  AlertDialogDescription,
+  AlertDialogFooter,
+  AlertDialogAction,
+  AlertDialogCancel,
+} from "@/components/ui/alert-dialog";
 
 function PasswordField({ label, id, error, ...inputProps }) {
   const [show, setShow] = useState(false);
@@ -35,13 +45,10 @@ function PasswordField({ label, id, error, ...inputProps }) {
 const MOCK_CURRENT_PASSWORD = "password123";
 
 export default function ResetPasswordPage() {
-  const [form, setForm] = useState({
-    current: "",
-    next: "",
-    confirm: "",
-  });
+  const [form, setForm] = useState({ current: "", next: "", confirm: "" });
   const [errors, setErrors] = useState({});
   const [success, setSuccess] = useState(false);
+  const [dialogOpen, setDialogOpen] = useState(false);
 
   function handleChange(e) {
     const { name, value } = e.target;
@@ -72,6 +79,7 @@ export default function ResetPasswordPage() {
     return newErrors;
   }
 
+  // Step 1: validate → open confirm dialog
   function handleSubmit(e) {
     e.preventDefault();
     const newErrors = validate();
@@ -79,7 +87,13 @@ export default function ResetPasswordPage() {
       setErrors(newErrors);
       return;
     }
+    setDialogOpen(true);
+  }
+
+  // Step 2: user confirmed → apply change
+  function handleConfirm() {
     setForm({ current: "", next: "", confirm: "" });
+    setDialogOpen(false);
     setSuccess(true);
   }
 
@@ -116,7 +130,6 @@ export default function ResetPasswordPage() {
             onChange={handleChange}
             error={errors.current}
           />
-
           <PasswordField
             label="New Password"
             id="next"
@@ -126,7 +139,6 @@ export default function ResetPasswordPage() {
             onChange={handleChange}
             error={errors.next}
           />
-
           <PasswordField
             label="Confirm New Password"
             id="confirm"
@@ -149,6 +161,27 @@ export default function ResetPasswordPage() {
           </div>
         </form>
       )}
+
+      {/* Confirmation dialog */}
+      <AlertDialog open={dialogOpen} onOpenChange={setDialogOpen}>
+        <AlertDialogContent>
+          <AlertDialogHeader>
+            <AlertDialogTitle>Confirm Password Change</AlertDialogTitle>
+            <AlertDialogDescription>
+              Are you sure you want to change your password? You will need to
+              use the new password the next time you log in.
+            </AlertDialogDescription>
+          </AlertDialogHeader>
+          <AlertDialogFooter>
+            <AlertDialogCancel onClick={() => setDialogOpen(false)}>
+              Cancel
+            </AlertDialogCancel>
+            <AlertDialogAction onClick={handleConfirm}>
+              Yes, change it
+            </AlertDialogAction>
+          </AlertDialogFooter>
+        </AlertDialogContent>
+      </AlertDialog>
     </div>
   );
 }
