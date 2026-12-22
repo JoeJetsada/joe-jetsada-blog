@@ -1,6 +1,8 @@
 import { Link } from "react-router-dom";
+import { formatDate } from "@/utils/formatDate";
 
-export default function BlogCard({ id, image, category, title, description, author, date }) {
+export default function BlogCard({ post }) {
+  const { id, image, category, title, description, author, date } = post;
   return (
     <div className="flex flex-col overflow-hidden rounded-2xl bg-white">
       <Link to={`/post/${id}`} className="aspect-[4/3] w-full overflow-hidden block">
@@ -28,7 +30,7 @@ export default function BlogCard({ id, image, category, title, description, auth
           </div>
           <span className="text-sm font-medium text-red-300">{author}</span>
           <span className="text-red-300">·</span>
-          <span className="text-sm text-red-300">{date}</span>
+          <span className="text-sm text-red-300">{formatDate(date)}</span>
         </div>
       </div>
     </div>
